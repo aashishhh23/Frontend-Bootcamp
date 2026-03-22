@@ -1,0 +1,11 @@
+DOM building is always parent → child.
+
+Pattern:
+
+create child
+attach child to parent
+
+Example:
+
+button → li
+li → ul

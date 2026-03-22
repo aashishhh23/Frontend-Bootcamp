@@ -1,0 +1,15 @@
+Important Mental Model
+
+Whenever you create DOM elements, always think in this order:
+
+1. create element
+2. modify element
+3. attach element
+
+Example pattern:
+
+let element = document.createElement("tag");
+
+element.innerText = "something";
+
+parent.appendChild(element);

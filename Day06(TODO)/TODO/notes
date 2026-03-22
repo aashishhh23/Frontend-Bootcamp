@@ -1,0 +1,73 @@
+Important Concept
+
+Remember this rule:
+
+Input fields → value
+Text elements → innerText
+HTML elements → innerHTML
+
+Example:
+
+input.value
+p.innerText
+div.innerHTML
+
+
+                     PRACTICE 
+Code
+let li = document.createElement("li");
+let button = document.createElement("button");
+
+taskList.appendChild(button);
+taskList.appendChild(li);
+Step-by-Step Execution
+Step 1
+
+Create elements in memory:
+
+li → <li></li>
+button → <button></button>
+
+Nothing is on the page yet.
+
+Step 2
+taskList.appendChild(button);
+
+Now the DOM becomes:
+
+ul
+ └ button
+Step 3
+taskList.appendChild(li);
+
+Now the DOM becomes:
+
+ul
+ ├ button
+ └ li
+
+So the button and li are siblings, not parent–child.
+
+That matches Option B:
+
+ul
+ ├ button
+ └ li
+Key DOM Rule
+
+appendChild() always attaches the element to the parent you call it on.
+
+parent.appendChild(child)
+
+Examples:
+
+ul.appendChild(li)
+li.appendChild(button)
+body.appendChild(div)
+
+Think like a tree:
+
+parent
+ └ child
+
+ 

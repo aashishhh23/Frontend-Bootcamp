@@ -1,0 +1,18 @@
+Very Important DOM Pattern
+
+Almost every dynamic UI follows this pattern:
+
+select parent
+create element
+modify element
+append element
+
+
+Example:
+let parent = document.querySelector("#list");
+
+let element = document.createElement("li");
+
+element.innerText = "Apple";
+
+parent.appendChild(element);

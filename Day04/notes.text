@@ -1,0 +1,54 @@
+Day 4 Revision Notes
+
+Write this cleanly.
+
+DOM
+
+DOM = Document Object Model
+
+JavaScript uses DOM to control HTML elements.
+
+Selecting Elements
+document.querySelector("selector")
+
+Examples:
+
+document.querySelector("h1")
+document.querySelector("#id")
+document.querySelector(".class")
+Changing Text
+element.innerText = "New text"
+Changing HTML
+element.innerHTML = "<b>Hello</b>"
+Events
+
+Events trigger actions.
+
+Example:
+
+element.addEventListener("click", function(){
+   code
+})
+Important Interview Questions
+Q1
+
+What does querySelector() return?
+
+Answer:
+
+first matching element
+Q2
+
+Difference between innerText and innerHTML?
+
+innerText → text only
+innerHTML → HTML + text
+
+
+#      DOM Pattern (Remember This)
+
+Frontend developers constantly do this pattern:
+
+1. Select element
+2. Listen for event
+3. Modify DOM
